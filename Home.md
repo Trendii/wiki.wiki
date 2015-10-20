@@ -7,4 +7,4 @@ Yelp is great at showing you highly rated venues nearby. Facebook and Swarm are 
 Trendii is a simple app that shows you nearby venues that are trending right now. Not yesterday. Not a couple of hours ago. Now.
 
 _*Trendii works best in or near cities worldwide._  
-(Powered by Foursquare.)
+(Powered by Foursquare)
