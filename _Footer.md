@@ -1,0 +1,1 @@
+[Download Trendii](https://itunes.apple.com/us/app/trendii-currently-trending/id1050518334?mt=8)
